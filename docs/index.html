@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PulseProof</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <p class="eyebrow">Observability Reliability Proof</p>
+    <h1>PulseProof</h1>
+    <p>SLO burn alerts traces logs anomalies and capacity in one senior proof.</p>
+  </div>
+  <div class="health"><span>Health score</span><strong id="health">74.05</strong><small>Synthetic demo data labelled</small></div>
+</header>
+<main>
+  <section class="grid" id="cards"></section>
+  <section class="panel">
+    <div class="panelhead"><h2>Error budget</h2><button id="refresh">Refresh demo</button></div>
+    <div id="slos"></div>
+  </section>
+  <section class="split">
+    <article class="panel"><h2>Alert timeline</h2><div id="alerts"></div></article>
+    <article class="panel"><h2>Trace critical path</h2><div id="trace"></div></article>
+  </section>
+  <section class="split">
+    <article class="panel"><h2>Capacity forecast</h2><canvas id="chart" width="720" height="300"></canvas><p id="forecast"></p></article>
+    <article class="panel"><h2>Log intelligence</h2><textarea id="logs" rows="8">2026-12-27T10:00:00Z ERROR checkout payment failed token=secretvalue
+2026-12-27T10:01:00Z WARN checkout retry queue growing
+2026-12-27T10:02:00Z INFO checkout recovered</textarea><button id="analyse">Analyse logs</button><pre id="logout"></pre></article>
+  </section>
+  <section class="panel"><h2>Proof surface</h2><div class="proof" id="proof"></div></section>
+</main>
+<footer>Built by Sherif Olabode. Synthetic demo values only on this page.</footer>
+<script src="app.js"></script>
+</body>
+</html>

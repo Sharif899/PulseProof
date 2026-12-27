@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f8fb;color:#102a43}
+header{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:44px clamp(20px,6vw,84px);background:linear-gradient(120deg,#ffffff,#dff6f3 55%,#fff1cf)}
+h1{font-size:clamp(44px,8vw,88px);line-height:.95;margin:6px 0;color:#073b4c}
+h2{margin:0 0 18px;color:#073b4c}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:#007f73}
+.health{background:#fff;border:1px solid #cfe3ea;border-radius:24px;padding:24px;min-width:220px;box-shadow:0 18px 45px #9db8c433;text-align:center}
+.health strong{display:block;font-size:54px;color:#007f73}
+.health span,.health small{color:#526d82}
+main{padding:28px clamp(16px,5vw,72px);display:grid;gap:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.card,.panel{background:#fff;border:1px solid #d9e6ec;border-radius:22px;padding:22px;box-shadow:0 10px 30px #9db8c422}
+.card strong{display:block;font-size:34px;color:#073b4c}
+.card span{color:#526d82}
+.panelhead{display:flex;justify-content:space-between;align-items:center;gap:16px}
+button{background:#007f73;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer}
+button:hover{background:#00665d}
+.slo{padding:16px 0;border-top:1px solid #e6eef2}
+.slo:first-child{border-top:0}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.bar{height:14px;background:#e8f0f4;border-radius:999px;overflow:hidden;margin-top:10px}
+.fill{height:100%;background:linear-gradient(90deg,#00a896,#ffd166)}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#e0f5f1;color:#00665d;font-weight:800}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.timeline{border-left:3px solid #bfe8e2;padding-left:18px;display:grid;gap:14px}
+textarea{width:100%;border:1px solid #cfe3ea;border-radius:14px;padding:12px;font:14px ui-monospace,monospace;background:#fbfeff;color:#102a43}
+pre{white-space:pre-wrap;background:#f4f8fb;border-radius:14px;padding:14px;overflow:auto}
+canvas{width:100%;height:auto;background:#fbfeff;border-radius:16px}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.proof div{background:#f4f8fb;border-radius:16px;padding:16px}
+footer{padding:28px;text-align:center;color:#526d82}
+@media(max-width:700px){header{flex-direction:column;align-items:flex-start}.health{width:100%}}
