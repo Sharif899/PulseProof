@@ -18,4 +18,4 @@ jobs:
       - name: Console syntax
         run: node --check docs/app.js
       - name: Demo smoke
-        run: python -m pulseproof --db :memory: demo > /tmp/pulseproof.json
+        run: "python -m pulseproof --db :memory: demo > /tmp/pulseproof.json"
